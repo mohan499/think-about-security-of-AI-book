@@ -8,6 +8,16 @@ An all-in-one AI security guide collected from various frameworks and standards.
 
 > **Status: manuscript draft (December 2026).** Facts marked "verify" are still being checked against primary sources (see Appendix E.2). Not yet copy-edited.
 
+## ☕ Support this book
+
+This book is free to read. If it helped you, you can buy the author a coffee: any amount is welcome.
+
+**UPI (India):** scan the QR code with any UPI app (Google Pay, PhonePe, Paytm, BHIM), or pay to the UPI ID **`santhimohan7@axl`**
+
+<img src="support/upi-qr.png" alt="UPI QR code to support the book" width="220">
+
+Starring ⭐ the repo and sharing it with colleagues helps too. Thank you!
+
 ## Contents
 
 | Folder | What is in it |
