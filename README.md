@@ -4,6 +4,8 @@
 
 Mohana Krushna Santhi, Cybersecurity Professional (CEH, ECSA, CCSK, CISM)
 
+An all-in-one AI security guide collected from various frameworks and standards.
+
 > **Status: manuscript draft (December 2026).** Facts marked "verify" are still being checked against primary sources (see Appendix E.2). Not yet copy-edited.
 
 ## Contents
